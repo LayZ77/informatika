@@ -1,0 +1,5 @@
+git init
+# в каталогах bin и obj записываются скомпилированные файлы */bin/ */obj/ # в каталоге .vs хранятся локальные настройки VisualStudio .vs/ # в каталоге packages хрянятся зависимости packages/
+git config user.name IGOR git config user.email igor_romanyuk_08@inbox.ru
+git config --global http.sslVerify false
+git config --system --unset credential.helper
